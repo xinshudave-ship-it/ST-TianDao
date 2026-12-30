@@ -1,0 +1,13 @@
+{
+  "display_name": "天道仪 · 叙事中枢 (TianDao Hub)",
+  "loading_order": 100,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "generate_interceptor": "tiandao_generateInterceptor",
+  "author": "TianDao Hub",
+  "version": "1.0.0",
+  "homePage": "https://github.com/xinshudave-ship-it/ST-TianDao",
+  "auto_update": false,
+  "minimum_client_version": "1.12.0"
+}
